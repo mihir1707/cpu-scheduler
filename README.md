@@ -28,11 +28,11 @@ This project demonstrates **CPU scheduling**, **memory management**, and process
   - Memory block visualization
   - Interactive updates in real-time
  
-  ![Description](https://github.com/phoenix0027/Operating-System-Simulator/blob/main/images/1.png)
-  ![Description](https://github.com/phoenix0027/Operating-System-Simulator/blob/main/images/2.png)
-  ![Description](https://github.com/phoenix0027/Operating-System-Simulator/blob/main/images/3.png)
-  ![Description](https://github.com/phoenix0027/Operating-System-Simulator/blob/main/images/4.png)
-  ![Description](https://github.com/phoenix0027/Operating-System-Simulator/blob/main/images/5.png)
+  ![Description](https://github.com/mihir1707/cpu-scheduler/blob/main/images/1.png)
+  ![Description](https://github.com/mihir1707/cpu-scheduler/blob/main/images/2.png)
+  ![Description](https://github.com/mihir1707/cpu-scheduler/blob/main/images/3.png)
+  ![Description](https://github.com/mihir1707/cpu-scheduler/blob/main/images/4.png)
+  ![Description](https://github.com/mihir1707/cpu-scheduler/blob/main/images/5.png)
 
 
 ---
